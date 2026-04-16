@@ -1,0 +1,6 @@
+{
+  "name": "KML Latitude Longitude Extractor",
+  "description": "Extract latitude and longitude coordinate pairs from KML, XML, or plain text with ease. Supports bulk extraction, duplicate removal, and export to CSV, TXT, and Excel.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
